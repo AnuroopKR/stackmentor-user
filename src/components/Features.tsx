@@ -9,8 +9,13 @@ const features = [
     title: "Online Code Compiler",
     desc: "Run and test code instantly in multiple programming languages.",
   },
-  {
+    {
     title: "MongoDB Playground",
+    desc: "Practice real MongoDB queries with live database environments.",
+    link:"/compilers/mongodb"
+  },
+  {
+    title: "MongoDB Exercise",
     desc: "Practice real MongoDB queries with live database environments.",
     link:"/exercises"
   },
