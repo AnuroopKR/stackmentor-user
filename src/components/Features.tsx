@@ -8,6 +8,7 @@ const features = [
   {
     title: "Online Code Compiler",
     desc: "Run and test code instantly in multiple programming languages.",
+    link:"/compilers/compiler"
   },
     {
     title: "MongoDB Playground",
